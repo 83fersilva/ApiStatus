@@ -1,0 +1,15 @@
+# Arquivos de compilação
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Logs
+*.log
+
+# Configurações locais
+appsettings.Development.json
+
